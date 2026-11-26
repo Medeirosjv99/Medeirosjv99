@@ -1,4 +1,4 @@
-<h1 align="center">Olá! 👋 Eu sou João Vitor de Medeiros</h1>
+<h1 align="center">Olá! Eu sou João Vitor de Medeiros</h1>
 
 <h3 align="center">
 Desenvolvedor Full Stack | Node.js • Vue.js • JavaScript
