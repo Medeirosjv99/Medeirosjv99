@@ -11,8 +11,6 @@
   <a href="https://www.twitch.tv/areiajv" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"></a>
 </p>
 
----
-
 ## 🚀 Sobre mim
 
 - 💼 Desenvolvedor Full Stack na **[Vexur](https://vexur.net)**, plataforma de venda e gestão de benefícios de saúde
@@ -24,8 +22,6 @@ Comecei na tecnologia aos **17 anos**, como **Técnico de Informática**, funç�
 
 Gosto de aprender novas tecnologias, enfrentar desafios e criar soluções que façam diferença de verdade.
 
----
-
 ## 💻 Tecnologias
 
 | Área | Stack |
@@ -35,23 +31,6 @@ Gosto de aprender novas tecnologias, enfrentar desafios e criar soluções que f
 | **Banco de dados** | ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) |
 | **Ferramentas** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white) |
 
----
-
-## 📊 Estatísticas
-
-<p align="center">
-  <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub">
-  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais usadas">
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Medeirosjv99/Medeirosjv99/output/github-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/Medeirosjv99/Medeirosjv99/output/github-snake.svg" alt="Cobrinha comendo o gráfico de contribuições">
-  </picture>
-</p>
-
----
 
 ## 🎓 Certificações
 
@@ -93,3 +72,17 @@ Gosto de aprender novas tecnologias, enfrentar desafios e criar soluções que f
     </td>
   </tr>
 </table>
+
+## 📊 Estatísticas
+
+<p align="center">
+  <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub">
+  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais usadas">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Medeirosjv99/Medeirosjv99/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Medeirosjv99/Medeirosjv99/output/github-snake.svg" alt="Cobrinha comendo o gráfico de contribuições">
+  </picture>
+</p>
