@@ -40,16 +40,18 @@ Gosto de aprender novas tecnologias, enfrentar desafios e criar soluções que f
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=dark&hide_border=true&langs_count=6" alt="Linguagens mais usadas">
+  <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub">
+  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais usadas">
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-snake.svg" alt="Cobrinha comendo o gráfico de contribuições">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Medeirosjv99/Medeirosjv99/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Medeirosjv99/Medeirosjv99/output/github-snake.svg" alt="Cobrinha comendo o gráfico de contribuições">
   </picture>
 </p>
+
+---
 
 ## 🎓 Certificações
 
